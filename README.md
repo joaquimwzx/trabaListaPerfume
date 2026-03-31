@@ -1,4 +1,4 @@
-
+```java
 import java.util.ArrayList;     // Importa lista dinâmica
 import java.util.Collections;  // Importa ordenação
 import java.util.Scanner;      // Importa entrada de dados
@@ -165,3 +165,4 @@ public class PerfumeSistema {
         scanner.close(); // Fecha o scanner
     }
 }
+```
